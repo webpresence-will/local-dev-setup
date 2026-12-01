@@ -54,7 +54,7 @@ services:
         condition: service_healthy
     volumes:
       - ./step_ca_data:/step-ca:ro
-      - ./step-ca/domains.txt:/config/domains.txt:ro
+      - ./step-ca/config/domains.txt:/config/domains.txt:ro
       - ./step-ca/issue-certificates.sh:/usr/local/bin/issue-local-certificates:ro
       - ./nginx/certificates:/certs
     entrypoint: ["/bin/sh", "/usr/local/bin/issue-local-certificates"]
