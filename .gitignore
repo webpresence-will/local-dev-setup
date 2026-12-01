@@ -24,7 +24,7 @@ step_ca_data/
 !nginx/conf.d/mailpit.conf
 
 # StepCA domains
-step-ca/domains.txt
+step-ca/config/domains.txt
 
 # Main compose file
 /docker-compose.yml
